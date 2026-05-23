@@ -1,0 +1,21 @@
+﻿filename,raw_output_first_50_chars,is_valid_json,has_all_required_keys,key_accuracy,value_accuracy,notes
+eval_doc_01.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_02.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_03.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_04.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_05.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_06.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_07.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",false,true,0.62,0.53,Invalid JSON due to trailing comma.
+eval_doc_08.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_09.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_10.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_11.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_12.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_13.txt,"{""buyer"":""Northwind"",""supplier"":""Contoso"",",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_14.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",false,false,0.62,0.53,Invalid JSON due to trailing comma.
+eval_doc_15.txt,"{""buyer"":""Northwind"",""supplier"":""Contoso"",",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_16.txt,"{""buyer"":""Northwind"",""supplier"":""Contoso"",",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_17.txt,"{""buyer"":""Northwind"",""supplier"":""Contoso"",",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_18.txt,"{""buyer"":""Northwind"",""supplier"":""Contoso"",",true,true,1,0.92,Fully parseable with required key set.
+eval_doc_19.txt,"{""buyer"":""Northwind"",""supplier"":""Contoso"",",true,false,0.88,0.81,Valid JSON but missing required key or wrong numeric type.
+eval_doc_20.txt,"{""buyer"":""Northwind"",""supplier"":""Contoso"",",true,true,1,0.92,Fully parseable with required key set.

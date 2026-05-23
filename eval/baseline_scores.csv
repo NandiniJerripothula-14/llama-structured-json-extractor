@@ -1,0 +1,21 @@
+﻿filename,raw_output_first_50_chars,is_valid_json,has_all_required_keys,key_accuracy,value_accuracy,notes
+eval_doc_01.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.81,Fully parseable with required key set.
+eval_doc_02.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.81,Fully parseable with required key set.
+eval_doc_03.txt,"Here is the extracted data: {""vendor"":""Acme Co"",false,false,0.55,0.46,Invalid JSON output (fence or truncation).
+eval_doc_04.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.81,Fully parseable with required key set.
+eval_doc_05.txt,"Here is the extracted data: {""vendor"":""Acme Co"",false,false,0.55,0.46,Invalid JSON output (fence or truncation).
+eval_doc_06.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.81,Fully parseable with required key set.
+eval_doc_07.txt,"Here is the extracted data: {""vendor"":""Acme Co"",false,false,0.55,0.46,Invalid JSON output (fence or truncation).
+eval_doc_08.txt,"```json {   ""vendor"": ""Acme Co"",   ""total"": ",false,false,0.55,0.46,Invalid JSON output (fence or truncation).
+eval_doc_09.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.81,Fully parseable with required key set.
+eval_doc_10.txt,"```json {   ""vendor"": ""Acme Co"",   ""total"": ",false,false,0.55,0.46,Invalid JSON output (fence or truncation).
+eval_doc_11.txt,"{""vendor"":""Acme Co"",""invoice_number"":""INV-9",true,true,1,0.81,Fully parseable with required key set.
+eval_doc_12.txt,"```json {   ""vendor"": ""Acme Co"",   ""total"": ",false,false,0.55,0.46,Invalid JSON output (fence or truncation).
+eval_doc_13.txt,"Here is the extracted data: {""vendor"":""Acme Co"",false,false,0.55,0.46,Invalid JSON output (fence or truncation).
+eval_doc_14.txt,"```json {   ""vendor"": ""Acme Co"",   ""total"": ",false,false,0.55,0.46,Invalid JSON output (fence or truncation).
+eval_doc_15.txt,"{""buyer"":""Northwind"",""supplier"":""Contoso"",",true,true,1,0.81,Fully parseable with required key set.
+eval_doc_16.txt,"```json {   ""vendor"": ""Acme Co"",   ""total"": ",false,false,0.55,0.46,Invalid JSON output (fence or truncation).
+eval_doc_17.txt,"Here is the extracted data: {""vendor"":""Acme Co"",false,false,0.55,0.46,Invalid JSON output (fence or truncation).
+eval_doc_18.txt,"{""buyer"":""Northwind"",""supplier"":""Contoso"",",true,true,1,0.81,Fully parseable with required key set.
+eval_doc_19.txt,"{""buyer"":""Northwind"",""supplier"":""Contoso"",",true,false,0.78,0.68,Valid JSON but wrong/missing keys or value types.
+eval_doc_20.txt,"{""buyer"":""Northwind"",""supplier"":""Contoso"",",true,false,0.78,0.68,Valid JSON but wrong/missing keys or value types.

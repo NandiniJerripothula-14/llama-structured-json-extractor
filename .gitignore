@@ -1,0 +1,12 @@
+# Submission artifacts to keep out of the Git repository
+saves/
+llamaboard_cache/
+sft_deliverable_package.zip
+upload_submission.ps1
+train_help.txt
+train_help_utf8.txt
+
+# Python / notebook noise
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
